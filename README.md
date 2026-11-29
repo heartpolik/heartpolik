@@ -2,7 +2,7 @@
 
 ```
 C            ████████████████░░░░  80.35%
-C++          █░░░░░░░░░░░░░░░░░░░  7.28%
+C++          █░░░░░░░░░░░░░░░░░░░  7.27%
 Python       █░░░░░░░░░░░░░░░░░░░  3.18%
 Makefile     ░░░░░░░░░░░░░░░░░░░░  2.45%
 HTML         ░░░░░░░░░░░░░░░░░░░░  2.09%
@@ -40,12 +40,11 @@ Batchfile    ░░░░░░░░░░░░░░░░░░░░  0.00%
 **Recent updates in last 6 weeks**
 
 ```
-heartpolik           Sat Nov 28 2026, LoC: +275 -265
+zb-remote            Sun Nov 29 2026, LoC: +143433 -411
+heartpolik           Sun Nov 29 2026, LoC: +277 -267
 packages             Fri Nov 27 2026, LoC: +18975 -4907
 cz-diskputer         Fri Nov 27 2026, LoC: +3378 -133
 cardputer-zero-tools Wed Nov 25 2026, LoC: +25761 -12785
-zb-remote            Mon Nov 23 2026, LoC: +142939 -310
-zmk-lilly            Thu Nov 19 2026, LoC: +2263 -375
 zmk                  Wed Nov 18 2026, LoC: +131 -41
 domofon-card         Sun Nov 15 2026, LoC: +413 -3
 ha-domofon           Sun Nov 15 2026, LoC: +2690 -98
