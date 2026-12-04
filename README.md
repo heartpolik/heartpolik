@@ -37,3 +37,18 @@ Objective-C  ░░░░░░░░░░░░░░░░░░░░  0.00%
 Batchfile    ░░░░░░░░░░░░░░░░░░░░  0.00%
 ```
 
+**Recent updates in last 6 weeks**
+
+```
+zmk-lilly            Fri Dec 04 2026, LoC: +4305 -379
+heartpolik           Fri Dec 04 2026, LoC: +285 -290
+zb-remote            Sun Nov 29 2026, LoC: +143433 -411
+packages             Fri Nov 27 2026, LoC: +18975 -4907
+cz-diskputer         Fri Nov 27 2026, LoC: +3378 -133
+cardputer-zero-tools Wed Nov 25 2026, LoC: +25761 -12785
+zmk                  Wed Nov 18 2026, LoC: +131 -41
+domofon-card         Sun Nov 15 2026, LoC: +413 -3
+ha-domofon           Sun Nov 15 2026, LoC: +2690 -98
+felicity_ha_wireless Fri Nov 13 2026, LoC: +1007 -1
+hardware-pocket-mixer Thu Oct 29 2026, LoC: +4129153 -2320537
+```
