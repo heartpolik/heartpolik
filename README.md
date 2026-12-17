@@ -40,8 +40,7 @@ Batchfile    ░░░░░░░░░░░░░░░░░░░░  0.00%
 **Recent updates in last 6 weeks**
 
 ```
-heartpolik           Thu Dec 17 2026, LoC: +237 -229
-zmk-lilly            Fri Dec 04 2026, LoC: +4305 -379
+heartpolik           Thu Dec 17 2026, LoC: +238 -230
 zb-remote            Sun Nov 29 2026, LoC: +143433 -411
 packages             Fri Nov 27 2026, LoC: +17724 -4802
 cz-diskputer         Fri Nov 27 2026, LoC: +3378 -133
