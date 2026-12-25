@@ -40,10 +40,11 @@ Batchfile    ░░░░░░░░░░░░░░░░░░░░  0.00%
 **Recent updates in last 6 weeks**
 
 ```
-heartpolik           Fri Dec 25 2026, LoC: +240 -237
+heartpolik           Fri Dec 25 2026, LoC: +241 -239
 zmk-lilly            Thu Dec 17 2026, LoC: +4384 -406
 zb-remote            Sun Nov 29 2026, LoC: +143433 -411
 packages             Fri Nov 27 2026, LoC: +15807 -4581
+cz-diskputer         Fri Nov 27 2026, LoC: +3378 -133
 cardputer-zero-tools Wed Nov 25 2026, LoC: +25761 -12785
 domofon-card         Sun Nov 15 2026, LoC: +3 -3
 ha-domofon           Sun Nov 15 2026, LoC: +207 -26
